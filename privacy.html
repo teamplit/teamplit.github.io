@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보 처리방침 - 팀플릿</title>
+<meta name="description" content="팀플릿이 어떤 정보를 받고, 어디에 쓰고, 언제 지우는지 적었어요.">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root {
+  --canvas: #F3F5F9; --card: #FFFFFF; --ink: #111827; --ink-2: #374151; --sub: #6B7280; --faint: #9CA3AF;
+  --line: #E8EBF0; --blue: #2F6BFF; --blue-soft: #EAF0FF;
+  --shadow: 0 1px 2px rgba(17, 24, 39, .04), 0 12px 32px -16px rgba(17, 24, 39, .14);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", system-ui, sans-serif; background: var(--canvas); color: var(--ink); line-height: 1.75; word-break: keep-all; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+header { position: sticky; top: 0; z-index: 10; background: rgba(243, 245, 249, .85); backdrop-filter: saturate(180%) blur(16px); -webkit-backdrop-filter: saturate(180%) blur(16px); }
+header .wrap { max-width: 1048px; height: 64px; display: flex; align-items: center; justify-content: space-between; }
+.brand { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 17px; letter-spacing: -.02em; }
+.brand img { width: 24px; height: 24px; }
+.back { font-size: 14px; font-weight: 600; color: var(--sub); }
+.back:hover { color: var(--ink); }
+main { padding: 56px 0 120px; }
+h1 { font-size: clamp(32px, 5vw, 44px); line-height: 1.2; letter-spacing: -.04em; font-weight: 800; }
+.lead { margin-top: 16px; font-size: 16.5px; color: var(--ink-2); }
+.date { margin-top: 10px; font-size: 14px; color: var(--faint); }
+.toc { margin-top: 36px; background: var(--card); border-radius: 20px; box-shadow: var(--shadow); padding: 22px 26px; }
+.toc b { font-size: 14px; color: var(--sub); }
+.toc ol { margin-top: 8px; padding-left: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 2px 24px; font-size: 15px; }
+.toc a:hover { color: var(--blue); }
+section { margin-top: 56px; scroll-margin-top: 84px; }
+h2 { font-size: 22px; letter-spacing: -.03em; font-weight: 800; }
+section p, section li { font-size: 15.5px; color: var(--ink-2); }
+section p { margin-top: 12px; }
+section ul { margin-top: 12px; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; }
+section strong { color: var(--ink); }
+.tbl { margin-top: 16px; background: var(--card); border-radius: 18px; box-shadow: var(--shadow); overflow: hidden; }
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+th, td { text-align: left; vertical-align: top; padding: 13px 18px; border-bottom: 1px solid var(--line); }
+tr:last-child td { border-bottom: 0; }
+th { font-size: 13px; color: var(--sub); font-weight: 700; background: #FAFBFC; }
+td:first-child { font-weight: 700; color: var(--ink); white-space: nowrap; }
+td { color: var(--ink-2); }
+.note { margin-top: 14px; font-size: 14px; color: var(--sub); }
+.mail { color: var(--blue); font-weight: 700; }
+footer { border-top: 1px solid var(--line); padding: 28px 0; font-size: 13.5px; color: var(--sub); }
+footer .wrap { max-width: 1048px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+@media (max-width: 640px) {
+  .toc ol { grid-template-columns: 1fr; }
+  th, td { padding: 11px 12px; }
+  td:first-child { white-space: normal; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/favicon.svg" alt="">팀플릿</a>
+    <a class="back" href="./">처음으로</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <h1>개인정보 처리방침</h1>
+    <p class="lead">팀플릿이 어떤 정보를 받고, 어디에 쓰고, 언제 지우는지 적었어요. 필요한 것만 받고, 광고나 판매에는 쓰지 않아요.</p>
+    <p class="date">시행일 2026년 12월 11일</p>
+
+    <nav class="toc">
+      <b>목차</b>
+      <ol>
+        <li><a href="#collect">받는 정보</a></li>
+        <li><a href="#use">쓰는 곳</a></li>
+        <li><a href="#keep">보관 기간과 삭제</a></li>
+        <li><a href="#share">다른 곳에 주는 경우</a></li>
+        <li><a href="#store">저장 위치와 보호</a></li>
+        <li><a href="#ai">AI 연결</a></li>
+        <li><a href="#rights">내 권리</a></li>
+        <li><a href="#contact">문의와 변경</a></li>
+      </ol>
+    </nav>
+
+    <section id="collect">
+      <h2>1. 받는 정보</h2>
+      <p>팀플릿은 이메일 주소, 전화번호, 비밀번호를 받지 않아요. 로그인은 카카오나 구글 계정으로 해요.</p>
+      <div class="tbl">
+        <table>
+          <tr><th>언제</th><th>받는 정보</th></tr>
+          <tr><td>가입과 로그인</td><td>카카오 또는 구글이 알려 주는 회원 번호, 이름(닉네임), 프로필 사진 주소</td></tr>
+          <tr><td>첫 설정</td><td>내가 고른 주 역할(기획, 디자인, 개발, 기타)</td></tr>
+          <tr><td>앱을 쓰는 동안</td><td>내가 만들거나 쓴 프로젝트, 공지, 댓글, 일정, 투표와 응답, 회의록, 할 일, 그리고 공지를 읽었는지 여부</td></tr>
+          <tr><td>로그인 유지</td><td>로그인을 이어 가기 위한 토큰. 서버에는 원문 대신 알아볼 수 없게 바꾼 값(해시)만 둬요</td></tr>
+          <tr><td>서비스 운영</td><td>요청 시각, 응답 속도, 오류 같은 서버 기록</td></tr>
+        </table>
+      </div>
+      <p class="note">맥 알림은 맥 시스템 기능으로 보내요. 알림을 위해 기기 정보를 따로 받지 않아요.</p>
+    </section>
+
+    <section id="use">
+      <h2>2. 쓰는 곳</h2>
+      <ul>
+        <li>로그인하고 내 계정을 알아보기</li>
+        <li>같은 프로젝트 멤버에게 내 이름과 사진, 내가 쓴 글 보여 주기</li>
+        <li>공지 읽음 확인, 다시 알림, 일정과 투표 알림 보내기</li>
+        <li>오류를 찾고 서버를 안정적으로 운영하기</li>
+      </ul>
+      <p>프로젝트 안의 내용은 <strong>그 프로젝트 멤버만</strong> 볼 수 있어요. 서버는 모든 요청에서 요청한 사람이 멤버인지 먼저 확인해요.</p>
+    </section>
+
+    <section id="keep">
+      <h2>3. 보관 기간과 삭제</h2>
+      <ul>
+        <li><strong>계정 정보</strong>: 탈퇴할 때까지 보관하고, 탈퇴하면 바로 지워요.</li>
+        <li><strong>내가 쓴 글</strong>: 팀 기록이라 탈퇴해도 남아요. 다만 이름과 사진은 지우고 "탈퇴한 멤버"로 보여요.</li>
+        <li><strong>로그인 토큰</strong>: 만료되거나 로그아웃하면 더 쓸 수 없고, 탈퇴하면 지워요.</li>
+        <li><strong>서버 기록</strong>: 운영에 필요한 동안만 두고 30일 안에 지워요.</li>
+      </ul>
+      <p>탈퇴한 뒤에도 같은 카카오나 구글 계정으로 다시 가입할 수 있어요. 이때는 새 계정으로 시작해요.</p>
+    </section>
+
+    <section id="share">
+      <h2>4. 다른 곳에 주는 경우</h2>
+      <p>내 정보를 팔거나 광고에 쓰려고 다른 곳에 주지 않아요. 아래 경우만 예외예요.</p>
+      <ul>
+        <li>로그인할 때 카카오나 구글과 주고받는 정보</li>
+        <li>내가 직접 연결한 AI 앱이 읽는 정보 (아래 6번)</li>
+        <li>법에 따라 요청이 있을 때</li>
+      </ul>
+    </section>
+
+    <section id="store">
+      <h2>5. 저장 위치와 보호</h2>
+      <ul>
+        <li>정보는 Oracle Cloud(OCI)에서 돌아가는 팀플릿 서버의 데이터베이스에 저장해요.</li>
+        <li>앱과 서버는 암호화된 연결(HTTPS)로만 주고받아요.</li>
+        <li>로그인 토큰은 내 맥의 키체인에 저장해요.</li>
+      </ul>
+    </section>
+
+    <section id="ai">
+      <h2>6. AI 연결</h2>
+      <p>AI 연결은 내가 직접 켤 때만 동작해요. 연결하면 내가 쓰는 AI 앱(Claude, Codex 등)이 <strong>내가 멤버인 프로젝트</strong>의 공지, 일정, 회의록, 할 일을 읽을 수 있어요.</p>
+      <p>AI가 읽은 내용은 그 AI 서비스로 보내지고, 그 회사의 개인정보 처리방침을 따라요. AI가 만든 결과는 제안으로만 들어오고, 사람이 확인해야 팀에 보여요. AI는 글을 지우거나 멤버를 관리할 수 없어요. 앱 설정에서 언제든 연결을 끌 수 있어요.</p>
+    </section>
+
+    <section id="rights">
+      <h2>7. 내 권리</h2>
+      <ul>
+        <li>내 정보를 보거나 고칠 수 있어요. 이름, 사진, 역할은 앱 설정에서 바꿔요.</li>
+        <li>앱 설정에서 언제든 탈퇴할 수 있어요.</li>
+        <li>그 밖의 요청은 아래 메일로 보내 주세요. 확인한 뒤 10일 안에 답할게요.</li>
+      </ul>
+      <p>팀플릿은 만 14세 이상이 쓰는 서비스예요.</p>
+    </section>
+
+    <section id="contact">
+      <h2>8. 문의와 변경</h2>
+      <p>개인정보 담당: 팀플릿 운영자<br>메일: <a class="mail" href="mailto:oh1334000@gmail.com">oh1334000@gmail.com</a></p>
+      <p>이 방침이 바뀌면 시행 7일 전에 이 페이지와 앱에서 알려요.</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>팀플릿, 마감이 있는 팀을 위한 맥 앱</span>
+    <a href="./">처음으로</a>
+  </div>
+</footer>
+</body>
+</html>
