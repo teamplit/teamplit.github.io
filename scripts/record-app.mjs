@@ -15,6 +15,7 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const outDir = join(root, 'assets', 'video');
 const W = 1440, H = 900, SCALE = 2;
+const SPEED = 1.4; // 녹화한 것보다 빠르게 재생
 
 // app/ 폴더를 잠깐 띄우는 서버
 const types = { '.html': 'text/html; charset=utf-8', '.svg': 'image/svg+xml', '.css': 'text/css', '.js': 'text/javascript' };
@@ -164,7 +165,7 @@ for (const [name, run] of Object.entries(scenes)) {
   writeFileSync(join(tmp, 'list.txt'), list);
   const mp4 = join(outDir, `${name}.mp4`);
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', join(tmp, 'list.txt'),
-    '-vf', 'scale=2560:-2:flags=lanczos,fps=30', '-c:v', 'libx264', '-preset', 'slow', '-tune', 'animation', '-crf', '18', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-an', mp4]);
+    '-vf', `setpts=PTS/${SPEED},scale=2560:-2:flags=lanczos,fps=30`, '-c:v', 'libx264', '-preset', 'slow', '-tune', 'animation', '-crf', '18', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-an', mp4]);
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', mp4, '-frames:v', '1', '-q:v', '2', join(outDir, `${name}.jpg`)]);
   rmSync(tmp, { recursive: true, force: true });
   console.log(`${name}: 프레임 ${frames.length}개 → ${mp4}`);
