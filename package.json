@@ -1,0 +1,12 @@
+{
+  "name": "teamplit-landing",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:app": "python3 scripts/build-app.py",
+    "record": "node scripts/record-app.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0"
+  }
+}
